@@ -953,6 +953,16 @@ section {
   background-color: var(--color-accent-light);
 }
 
+.contact .contact-alt {
+  margin: 24px 0 0;
+  font-size: 0.95rem;
+}
+
+.contact .contact-alt a {
+  color: #fff;
+  text-decoration: underline;
+}
+
 /* ---------- Footer ---------- */
 
 .site-footer {
